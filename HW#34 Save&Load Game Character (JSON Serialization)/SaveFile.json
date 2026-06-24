@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "Henry",
+    "ClassType": "Mage",
+    "Level": 3,
+    "Health": 50,
+    "Mana": 150
+  },
+  {
+    "Name": "Joe",
+    "ClassType": "Warrior",
+    "Level": 5,
+    "Health": 70,
+    "Mana": 50
+  },
+  {
+    "Name": "Jorge",
+    "ClassType": "Paladin",
+    "Level": 7,
+    "Health": 100,
+    "Mana": 250
+  }
+]
